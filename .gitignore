@@ -1,0 +1,8 @@
+data/
+chest_xray/
+__pycache__/
+.DS_Store
+.vscode/
+venv/
+env/
+*.pth
